@@ -23,7 +23,7 @@ body.dark-mode {
 }
 
 body {
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: system-ui, -apple-system, system-ui;
   background-color: var(--bg);
   color: var(--text);
   margin: 0;
