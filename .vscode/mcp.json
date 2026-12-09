@@ -1,0 +1,13 @@
+﻿{
+  "servers": {
+    "filesystem-proyecto": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/nginx"
+      ]
+    }
+  }
+}
