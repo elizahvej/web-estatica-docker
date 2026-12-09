@@ -3,21 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Porfolio Dev Full Stack</title>
+  <title>Elizabeth H. V. | Full Stack Developer</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Hola, soy Desarrollador Full Stack</h1>
-    <button id="theme-btn">Cambiar Tema</button>
-  </header>
-  <main>
-    <section>
-      <h2>Sobre este proyecto</h2>
-      <p>Web estática desplegada con NGINX, Docker y flujo Gitflow.</p>
-      <p id="fecha-actual"></p>
-    </section>
-  </main>
+  <div class="container">
+    <header>
+      <div>
+        <span class="badge">Full Stack Developer</span>
+        <h1>Hola, soy Elizabeth Arévalo Duque - Full Stack Developer</h1>
+      </div>
+      <button id="theme-btn">🌓 Cambiar Tema</button>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Sobre este proyecto</h2>
+        <p>Aplicación web estática desplegada mediante servidor <strong>NGINX</strong> con autenticación básica dentro de un contenedor <strong>Docker</strong>, gestionada con flujo profesional <strong>Gitflow</strong> e integración contextual de IA mediante <strong>Protocolo MCP</strong>.</p>
+        <p id="fecha-actual" class="date-tag"></p>
+      </section>
+
+      <section class="card">
+        <h2>Stack y Arquitectura Aplicada</h2>
+        <div class="tags">
+          <span class="tag">HTML5 & CSS3</span>
+          <span class="tag">JavaScript ES6</span>
+          <span class="tag">NGINX Auth Basic</span>
+          <span class="tag">Docker Alpine</span>
+          <span class="tag">Git & Gitflow</span>
+          <span class="tag">MCP Filesystem</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Desarrollado por <strong>Elizabeth H. V.</strong> &bull; Repositorio en <a href="https://github.com" target="_blank">GitHub</a></p>
+    </footer>
+  </div>
   <script src="app.js"></script>
 </body>
 </html>
