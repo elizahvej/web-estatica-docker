@@ -47,7 +47,7 @@ header {
 
 .badge {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 1.6rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -57,7 +57,7 @@ header {
 
 h1 {
   margin: 0;
-  font-size: 1.85rem;
+  font-size: 1.60rem;
 }
 
 h2 {
